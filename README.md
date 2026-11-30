@@ -12,6 +12,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v3.1.0 | [`v3.1.0`](https://github.com/chainguard-actions/hoverkraft-tech-compose-action/tree/v3.1.0) | [`ee6af68`](https://github.com/hoverkraft-tech/compose-action/commit/ee6af68587292d72db67743171809c19787df4c9) | [`HARDENING.md`](https://github.com/chainguard-actions/hoverkraft-tech-compose-action/blob/v3.1.0/HARDENING.md) |
 | v3.2.0 | [`v3.2.0`](https://github.com/chainguard-actions/hoverkraft-tech-compose-action/tree/v3.2.0) | [`b659c74`](https://github.com/hoverkraft-tech/compose-action/commit/b659c744ee9bed25aea2307c017ad849bd104433) | [`HARDENING.md`](https://github.com/chainguard-actions/hoverkraft-tech-compose-action/blob/v3.2.0/HARDENING.md) |
 | v3.2.1 | [`v3.2.1`](https://github.com/chainguard-actions/hoverkraft-tech-compose-action/tree/v3.2.1) | [`cdaf49f`](https://github.com/hoverkraft-tech/compose-action/commit/cdaf49f2d715a87c3387e86cb35c772b14f0efe0) | [`HARDENING.md`](https://github.com/chainguard-actions/hoverkraft-tech-compose-action/blob/v3.2.1/HARDENING.md) |
+| v3.2.2 | [`v3.2.2`](https://github.com/chainguard-actions/hoverkraft-tech-compose-action/tree/v3.2.2) | [`2b5b9a2`](https://github.com/hoverkraft-tech/compose-action/commit/2b5b9a275511b1f6f417d2095608d6290c10aec4) | [`HARDENING.md`](https://github.com/chainguard-actions/hoverkraft-tech-compose-action/blob/v3.2.2/HARDENING.md) |
 
 ## Privacy
 
